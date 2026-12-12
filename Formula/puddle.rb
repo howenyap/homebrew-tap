@@ -2,12 +2,12 @@ class Puddle < Formula
   desc "CLI for Raindrop.io"
   homepage "https://github.com/howenyap/puddle"
   license "MIT"
-  version "0.1.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/howenyap/puddle/releases/download/v0.1.0/puddle-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "0fe35a719b1f4805f444365207f82a3fc45435d96f339fb3eac9e3b7eb298618"
+      url "https://github.com/howenyap/puddle/releases/download/v0.3.0/puddle-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2fcf081f719f7e20d4300430e652bb70b3aa5ec131eb269d63ecc4bd188eb925"
     end
   end
 
